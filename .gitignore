@@ -1,0 +1,10 @@
+data/raw/*.csv
+data/processed/*.csv
+data/output/*.csv
+models/*.pkl
+models/*.joblib
+archive.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
